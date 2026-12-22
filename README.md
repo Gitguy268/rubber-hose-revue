@@ -8,11 +8,12 @@ A rooftop rubber-hose cartoon with a musical saw, and Cannonball Capers, an aste
 
 The pages are `index.html`, `cartoon.html` and `asteroids.html`.
 
-<!-- live-links -->
-**Live:** [gitguy268.github.io/rubber-hose-revue](https://gitguy268.github.io/rubber-hose-revue/) · [rubber-hose-revue.vercel.app](https://rubber-hose-revue.vercel.app)
-<!-- /live-links -->
+In both, `M` mutes, `S` switches the sepia look and `F` steadies the picture. In Cannonball Capers the arrow keys steer and thrust, `Space` fires and `P` pauses. Touch buttons and a gamepad work too.
 
-<!-- run-steps:start -->
+![The cartoon: a dog plays the musical saw on a rooftop under a smiling moon](docs/screenshot.jpg)
+
+**Live:** [gitguy268.github.io/rubber-hose-revue](https://gitguy268.github.io/rubber-hose-revue/) · [rubber-hose-revue.vercel.app](https://rubber-hose-revue.vercel.app)
+
 ## Run it locally, step by step
 
 1. **Get the code:**
@@ -23,7 +24,6 @@ The pages are `index.html`, `cartoon.html` and `asteroids.html`.
    ```
 
 2. **Open `index.html`** by double-clicking it. There is nothing to install or build.
-<!-- run-steps:end -->
 
 ## Licence
 
